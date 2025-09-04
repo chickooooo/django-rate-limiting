@@ -6,6 +6,7 @@ A simple Django project demonstrating how to implement **rate limiting (throttli
 
 ## Table of Contents
 
+* [Medium Article](#medium-article)
 * [Features](#features)
 * [Tech Stack](#tech-stack)
 * [Installation](#installation)
@@ -14,6 +15,13 @@ A simple Django project demonstrating how to implement **rate limiting (throttli
 * [Throttling Behavior](#throttling-behavior)
 * [Testing the Rate Limits](#testing-the-rate-limits)
 * [Folder Structure](#folder-structure)
+
+---
+
+## Medium Article
+
+If you want a walkthrough of the codebase, you can refer to this medium article:
+**[Django Snippet: Rate Limiting](https://medium.com/@kshitij2549/django-snippet-rate-limiting-604d0817a047)**
 
 ---
 
